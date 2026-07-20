@@ -1,0 +1,63 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Montserrat:wght@300;400;500;600;700&family=Cinzel:wght@400;500;600;700&family=Pinyon+Script&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Cormorant Garamond", Georgia, serif;
+  --font-sans: "Montserrat", sans-serif;
+  --font-cursive: "Pinyon Script", cursive;
+  --font-display: "Cinzel", serif;
+  
+  --color-wedding-burgundy: #5c1d24;
+  --color-wedding-wine: #6b1f24;
+  --color-wedding-rose: #d4a373;
+  --color-wedding-gold: #c5a880;
+  --color-wedding-ivory: #faf7f2;
+  --color-wedding-green: #2d4a3b;
+}
+
+/* Custom premium styles */
+html, body {
+  font-family: var(--font-sans);
+  background-color: #faf7f2;
+  color: #2d4a3b;
+  overflow-x: hidden;
+}
+
+/* Elegant custom scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #faf7f2;
+}
+::-webkit-scrollbar-thumb {
+  background: #c5a880;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #ab8e65;
+}
+
+/* Foil text shimmer effect */
+.shimmer-text {
+  background: linear-gradient(
+    to right,
+    #9f703e 20%,
+    #dfba82 40%,
+    #f3e0b8 60%,
+    #dfba82 80%,
+    #9f703e 100%
+  );
+  background-size: 200% auto;
+  color: transparent;
+  -webkit-background-clip: text;
+  background-clip: text;
+  animation: shine 6s linear infinite;
+}
+
+@keyframes shine {
+  to {
+    background-position: 200% center;
+  }
+}
+
