@@ -64,17 +64,17 @@ const ArtDecoCornerRight = ({ className }: { className?: string }) => (
 export default function InvitationCard({ theme = "minimalist" }: InvitationCardProps) {
   // Translate sets for Russian only support
   const t = {
-    joinUs: "����������",
-    forWeddingOf: "�� ���� ���������",
-    names: "������� & �������",
-    month: "������",
-    day: "�����������",
+    joinUs: "Приглашаем",
+    forWeddingOf: "на свадьбу",
+    names: "Юсупбек & Айгерим",
+    month: "АВГУСТ",
+    day: "ВОСКРЕСЕНЬЕ",
     year: "2026",
-    time: "� 18:00",
-    venue: "�������� ������л",
-    venueAddress: "�. �������, ��. ��������-1, 1",
-    hostsLabel: "������� ��������� � ����� �����������",
-    inviteText: "���������� ��� ��������� � ���� ���� ���������, ��������� � ������������� ���� ����� �����. �� ����� ��������� ������ ��� �� ����� ���������!",
+    time: "В 18:00",
+    venue: "[Впишите название места]",
+    venueAddress: "[Впишите точный адрес]",
+    hostsLabel: "[Впишите текст, напр. «Родители жениха и невесты приглашают»]",
+    inviteText: "[Впишите текст приглашения — тёплые слова к гостям]",
   };
 
   // Sage Green & Gold Theme (Always selected)
@@ -133,7 +133,7 @@ export default function InvitationCard({ theme = "minimalist" }: InvitationCardP
           {/* Names block in gorgeous elegant serif italic */}
           <div className="my-8">
             <h1 className={`font-serif italic font-light text-4xl sm:text-5xl lg:text-6xl ${s.textCursive} tracking-wide leading-tight transition-colors duration-1000`}>
-              ������� <span className={`font-serif not-italic font-normal ${s.textCursive} mx-2 text-3xl sm:text-4xl`}>&</span> �������
+              Юсупбек <span className={`font-serif not-italic font-normal ${s.textCursive} mx-2 text-3xl sm:text-4xl`}>&</span> Айгерим
             </h1>
           </div>
 
@@ -185,7 +185,7 @@ export default function InvitationCard({ theme = "minimalist" }: InvitationCardP
           {/* Venue text style */}
           <div className="my-8">
             <p className={`font-display text-xs tracking-[0.2em] text-wedding-gold font-semibold uppercase mb-2`}>
-              ����� ����������
+              Место проведения
             </p>
             <h2 className={`font-display text-base sm:text-lg font-bold tracking-widest ${s.textSerifUppercase} transition-colors duration-1000 mb-1`}>
               {t.venue}
@@ -204,7 +204,7 @@ export default function InvitationCard({ theme = "minimalist" }: InvitationCardP
                 className={`px-6 py-2.5 rounded-full font-sans font-medium text-xs uppercase tracking-wider transition-all shadow-md flex items-center justify-center gap-2 cursor-pointer ${s.btnPrimary}`}
               >
                 <MapPin className="w-4 h-4" />
-                ������ ���������
+                Построить маршрут
               </a>
             </div>
           </div>

@@ -40,10 +40,10 @@ export default function Countdown({ theme = "minimalist" }: CountdownProps) {
   }, [targetDate]);
 
   const timeBlocks = [
-    { label: "����", value: timeLeft.days, labelUz: "Kun" },
-    { label: "�����", value: timeLeft.hours, labelUz: "Soat" },
-    { label: "�����", value: timeLeft.minutes, labelUz: "Daqiqa" },
-    { label: "������", value: timeLeft.seconds, labelUz: "Soniya" },
+    { label: "Дней", value: timeLeft.days, labelUz: "Kun" },
+    { label: "Часов", value: timeLeft.hours, labelUz: "Soat" },
+    { label: "Минут", value: timeLeft.minutes, labelUz: "Daqiqa" },
+    { label: "Секунд", value: timeLeft.seconds, labelUz: "Soniya" },
   ];
 
   // Dynamic styles based on theme
@@ -76,12 +76,12 @@ export default function Countdown({ theme = "minimalist" }: CountdownProps) {
   return (
     <div id="countdown-container" className={`my-8 px-4 py-6 rounded-2xl max-w-md mx-auto transition-all duration-1000 ${current.containerBg}`}>
       <h3 className={`font-serif text-lg font-medium uppercase tracking-wider text-center mb-5 transition-colors duration-1000 ${current.titleText}`}>
-        �� ������� ��������:
+        До свадьбы осталось:
       </h3>
       
       {timeLeft.isOver ? (
         <div className={`text-center font-serif text-xl py-3 ${current.titleText}`}>
-          ���� ���������� ���� ������! ??
+          День свадьбы настал! 🎉
         </div>
       ) : (
         <div className="grid grid-cols-4 gap-2 sm:gap-4 max-w-sm mx-auto">

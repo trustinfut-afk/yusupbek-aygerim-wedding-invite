@@ -53,7 +53,7 @@ export default function MusicPlayer({ isPlaying, setIsPlaying }: MusicPlayerProp
         id="btn-toggle-music"
         onClick={togglePlay}
         className="flex items-center justify-center text-wedding-gold hover:text-white transition-colors duration-300"
-        title={isPlaying ? "�����" : "������ ������"}
+        title={isPlaying ? "Пауза" : "Играть музыку"}
       >
         <Music className={`w-5 h-5 ${isPlaying ? "animate-spin" : ""}`} style={{ animationDuration: "6s" }} />
       </button>
@@ -70,7 +70,7 @@ export default function MusicPlayer({ isPlaying, setIsPlaying }: MusicPlayerProp
             id="btn-toggle-mute"
             onClick={toggleMute}
             className="text-wedding-gold hover:text-white transition-colors duration-300 ml-1"
-            title={isMuted ? "�������� ����" : "��������� ����"}
+            title={isMuted ? "Включить звук" : "Выключить звук"}
           >
             {isMuted ? <VolumeX className="w-4 h-4" /> : <Volume2 className="w-4 h-4" />}
           </button>

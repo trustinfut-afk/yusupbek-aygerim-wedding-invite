@@ -45,7 +45,7 @@ export default function App() {
                 transition={{ delay: 0.3, duration: 0.8 }}
                 className="font-display text-xs sm:text-[13px] tracking-[0.25em] text-[#1d3527]/70 font-semibold uppercase mb-4"
               >
-                ����������� �� �������
+                Приглашение на свадьбу
               </motion.p>
 
               {/* Names Cursive */}
@@ -55,9 +55,9 @@ export default function App() {
                 transition={{ delay: 0.5, duration: 1 }}
                 className="font-serif italic font-light text-5xl sm:text-6xl text-[#345c47] my-6 leading-tight"
               >
-                ������� <br />
+                Юсупбек <br />
                 <span className="font-serif italic font-normal mx-2 text-3xl">&amp;</span> <br />
-                �������
+                Айгерим
               </motion.h1>
 
               {/* Decorative line */}
@@ -89,7 +89,7 @@ export default function App() {
                   <div className="flex flex-col items-center gap-1.5 z-10">
                     <Heart className="w-5 h-5 text-[#c5a880] fill-[#c5a880] group-hover:scale-110 transition-transform duration-300" />
                     <span className="font-sans text-[11px] sm:text-xs tracking-[0.15em] font-medium uppercase text-white/90">
-                      �������
+                      Открыть
                     </span>
                   </div>
                 </button>
@@ -102,7 +102,7 @@ export default function App() {
                 transition={{ delay: 1.2, duration: 0.8 }}
                 className="font-sans text-[10px] sm:text-xs text-[#5a7065] tracking-wide max-w-xs mx-auto"
               >
-                ����������, �������� ���� �� ����� ���������� ��� ������������ ������������� ?
+                Пожалуйста, включите звук, чтобы насладиться атмосферой этого момента 🎵
               </motion.p>
             </div>
           </motion.div>
